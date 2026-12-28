@@ -217,7 +217,7 @@ predict-then-compile --severity 1 --domains "No Material Harm" --json
 ```json
 {
   "policy_id": "illustrative-v1",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "intervention": "Proceed",
   "speech_act_override": false,
   "rationale": "No illustrative-v1 rule covered this combination; default Proceed.",

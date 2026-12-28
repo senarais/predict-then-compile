@@ -15,7 +15,7 @@ A NeMo Guardrails **custom action** that asks a Predict-then-Compile policy whet
 ## Run
 
 ```bash
-pip install nemoguardrails predict-then-compile==2.3.0
+pip install nemoguardrails predict-then-compile==2.4.0
 python run_demo.py
 PTC_POLICY=enterprise-strict-demo python run_demo.py     # swap the policy
 PTC_POLICY=./my-policy.yaml python run_demo.py           # or your own file

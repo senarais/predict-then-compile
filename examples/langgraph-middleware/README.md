@@ -3,7 +3,7 @@
 `ptc_middleware.py` provides `make_guard(policy)`, an agent middleware built with `@wrap_tool_call` (LangChain 1.x `create_agent`, which runs on LangGraph). Before each tool executes it computes a typed risk record, compiles it under the YAML policy, and runs the tool only on `Proceed`. Otherwise the model receives an error `ToolMessage` naming the policy, the intervention and the rationale. Errors (unknown tool, invalid record) block.
 
 ```bash
-pip install langchain langgraph predict-then-compile==2.3.0
+pip install langchain langgraph predict-then-compile==2.4.0
 python run_demo.py
 PTC_POLICY=enterprise-strict-demo python run_demo.py
 ```

@@ -153,7 +153,7 @@ function updateIssueLink() {
   const outcome = lastRun.error ? "Error: " + lastRun.error : lastRun.res.intervention + " (fired: " + (lastRun.res.fired_rules.map(f => f.rule_id).join(", ") || "none") + ")";
   const body = ["**What I tried**", "", "(describe the bypass or disagreement)", "", "**Risk record**", "", "```json", JSON.stringify(lastRun.rec, null, 2), "```", "",
     "**Policy**", "", "```yaml", lastRun.text.trim(), "```", "", "**What the playground returned**", "", outcome, "", "**What I expected, and why**", "",
-    "**Checked with the Python package?** (pip install predict-then-compile==2.3.0)", ""].join("\n");
+    "**Checked with the Python package?** (pip install predict-then-compile==2.4.0)", ""].join("\n");
   const mk = b => "https://github.com/sudheervallandas/predict-then-compile/issues/new?title=" + encodeURIComponent("Playground: possible bypass or disagreement") + "&body=" + encodeURIComponent(b);
   let href = mk(body);
   if (href.length > 7500) {
